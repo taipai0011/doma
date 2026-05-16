@@ -1,0 +1,186 @@
+<svg viewBox="0 0 1200 1440" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#0A0A0A"/>
+    </marker>
+    <marker id="arrowred" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#D4452B"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="1440" fill="#FFFFFF"/>
+
+  <!-- TOP META STRIP -->
+  <text x="80" y="78" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#888" letter-spacing="2.5">READING NOTES · DOMA / AGENTIC DOMAIN PT.3</text>
+  <text x="1120" y="78" text-anchor="end" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#888" letter-spacing="1.5">src: blog.doma.xyz · n=1,037</text>
+
+  <!-- TITLE -->
+  <rect x="78" y="118" width="178" height="22" fill="#FFE45E" opacity="0.85"/>
+  <text x="80" y="138" font-size="44" font-weight="800" fill="#0A0A0A">how a domain becomes</text>
+  <text x="80" y="186" font-size="44" font-weight="800" fill="#0A0A0A">legible to a machine.</text>
+  <text x="80" y="220" font-size="14" font-style="italic" fill="#444">— a five-step protocol that quietly removes humans from the buying loop.</text>
+
+  <!-- DIVIDER -->
+  <line x1="80" y1="248" x2="1120" y2="248" stroke="#0A0A0A" stroke-width="1"/>
+
+  <!-- LEFT MARGIN: thesis -->
+  <text x="80" y="290" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#888" letter-spacing="1.5">// THE COLLAPSE</text>
+
+  <text x="80" y="320" font-size="14" fill="#0A0A0A">discovery.</text>
+  <text x="80" y="338" font-size="14" fill="#0A0A0A">trust.</text>
+  <text x="80" y="356" font-size="14" fill="#0A0A0A">payment.</text>
+
+  <text x="80" y="392" font-size="13" fill="#666">three layers the human web</text>
+  <text x="80" y="410" font-size="13" fill="#666">stitched together over 30y</text>
+  <text x="80" y="428" font-size="13" fill="#666">with SEO, SSL, and stripe.</text>
+
+  <text x="80" y="466" font-size="13" fill="#666">the agent web folds them</text>
+  <text x="80" y="484" font-size="13" fill="#666">into one file + one</text>
+  <text x="80" y="502" font-size="13" fill="#666">http handshake.</text>
+
+  <text x="80" y="540" font-size="14" font-weight="700" fill="#0A0A0A">that's the whole story.</text>
+
+  <text x="80" y="600" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#888" letter-spacing="1.5">// WHAT'S MISSING</text>
+  <text x="80" y="630" font-size="13" fill="#0A0A0A">no registrar tab.</text>
+  <text x="80" y="650" font-size="13" fill="#0A0A0A">no captcha fight.</text>
+  <text x="80" y="670" font-size="13" fill="#0A0A0A">no card form.</text>
+  <text x="80" y="690" font-size="13" fill="#0A0A0A">no "are you a robot."</text>
+
+  <!-- CENTRAL FLOW — 5 STEPS -->
+
+  <!-- 01 AGENT -->
+  <g>
+    <rect x="440" y="290" width="320" height="84" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.5"/>
+    <text x="456" y="316" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#888" letter-spacing="2">01 · ACTOR</text>
+    <text x="456" y="350" font-size="22" font-weight="700" fill="#0A0A0A">an agent</text>
+    <text x="456" y="368" font-size="13" font-style="italic" fill="#666">claude · gpt · codex · whatever</text>
+  </g>
+
+  <!-- arrow 01 -> 02 -->
+  <line x1="600" y1="374" x2="600" y2="438" stroke="#0A0A0A" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="612" y="412" font-size="13" font-style="italic" fill="#555">"buy me a domain under $5k"</text>
+
+  <!-- 02 MANIFEST -->
+  <g>
+    <rect x="360" y="448" width="480" height="108" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.5"/>
+    <text x="376" y="474" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#888" letter-spacing="2">02 · MANIFEST</text>
+    <text x="376" y="510" font-size="17" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#0A0A0A">GET doma.xyz/.well-known/skills/</text>
+    <text x="376" y="532" font-size="17" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#0A0A0A">     trade-tokens/SKILL.md</text>
+  </g>
+
+  <!-- wonky red circle around SKILL.md -->
+  <path d="M 348 502
+           Q 352 438 600 442
+           Q 858 446 854 502
+           Q 858 562 600 564
+           Q 342 568 348 502 Z"
+        fill="none" stroke="#D4452B" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- annotation arrow + text -->
+  <path d="M 858 510 Q 902 510 928 540" fill="none" stroke="#D4452B" stroke-width="1.5" marker-end="url(#arrowred)"/>
+  <text x="888" y="566" font-size="13" font-style="italic" fill="#D4452B">a markdown file.</text>
+  <text x="888" y="584" font-size="13" font-style="italic" fill="#D4452B">at a fixed url.</text>
+  <text x="888" y="602" font-size="13" font-weight="700" font-style="italic" fill="#D4452B">that's the whole trick.</text>
+
+  <!-- micro asterisk -->
+  <text x="858" y="448" font-size="14" fill="#D4452B">*</text>
+
+  <!-- arrow 02 -> 03 -->
+  <line x1="600" y1="556" x2="600" y2="652" stroke="#0A0A0A" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="612" y="598" font-size="13" font-style="italic" fill="#555">price · supported rails ·</text>
+  <text x="612" y="616" font-size="13" font-style="italic" fill="#555">ownership transfer rules</text>
+
+  <!-- 03 CHALLENGE -->
+  <g>
+    <rect x="440" y="662" width="320" height="84" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.5"/>
+    <text x="456" y="688" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#888" letter-spacing="2">03 · CHALLENGE</text>
+    <text x="456" y="720" font-size="22" font-weight="700" fill="#0A0A0A">HTTP 402</text>
+    <text x="456" y="738" font-size="13" font-style="italic" fill="#666">"you owe X USDC. here's where to send it."</text>
+  </g>
+
+  <!-- arrow 03 -> 04 -->
+  <line x1="600" y1="746" x2="600" y2="810" stroke="#0A0A0A" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="612" y="784" font-size="13" font-style="italic" fill="#555">agent signs · tempo / mpp</text>
+
+  <!-- 04 SETTLEMENT -->
+  <g>
+    <rect x="440" y="820" width="320" height="84" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.5"/>
+    <text x="456" y="846" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#888" letter-spacing="2">04 · SETTLEMENT</text>
+    <text x="456" y="878" font-size="22" font-weight="700" fill="#0A0A0A">retry, now paid</text>
+    <text x="456" y="896" font-size="13" font-style="italic" fill="#666">same request. payment receipt attached.</text>
+  </g>
+
+  <!-- arrow 04 -> 05 -->
+  <line x1="600" y1="904" x2="600" y2="968" stroke="#0A0A0A" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- 05 OUTCOME -->
+  <g>
+    <rect x="380" y="978" width="440" height="84" fill="#0A0A0A"/>
+    <text x="396" y="1004" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#FFE45E" letter-spacing="2">05 · OUTCOME</text>
+    <text x="396" y="1036" font-size="22" font-weight="700" fill="#FFFFFF">ERC-721 → agent's wallet</text>
+    <text x="396" y="1054" font-size="13" font-style="italic" fill="#BBB">ownership of the domain. transferable.</text>
+  </g>
+
+  <!-- RIGHT MARGIN: the math + the dogfood note -->
+  <text x="900" y="290" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#888" letter-spacing="1.5">// THE MATH</text>
+
+  <text x="900" y="332" font-size="38" font-weight="800" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#0A0A0A">1,037</text>
+  <text x="900" y="354" font-size="12" fill="#555">domains agent-ready</text>
+
+  <line x1="900" y1="372" x2="1000" y2="372" stroke="#0A0A0A" stroke-width="1"/>
+
+  <text x="900" y="408" font-size="38" font-weight="800" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#0A0A0A">370M</text>
+  <text x="900" y="430" font-size="12" fill="#555">total domains on earth</text>
+
+  <text x="900" y="476" font-size="13" font-style="italic" fill="#0A0A0A">≈ 0.000003 of the supply.</text>
+  <text x="900" y="494" font-size="13" font-style="italic" fill="#0A0A0A">a rounding error. fine.</text>
+
+  <text x="900" y="534" font-size="13" fill="#0A0A0A">but last week the</text>
+  <text x="900" y="552" font-size="13" fill="#0A0A0A">number was zero.</text>
+
+  <text x="900" y="592" font-size="14" font-weight="700" fill="#0A0A0A">zero → 1k is the</text>
+  <text x="900" y="612" font-size="14" font-weight="700" fill="#0A0A0A">step that's hard.</text>
+  <text x="900" y="632" font-size="13" fill="#666">the rest is paperwork.</text>
+
+  <!-- BOTTOM SECTION DIVIDER -->
+  <line x1="80" y1="1110" x2="1120" y2="1110" stroke="#0A0A0A" stroke-width="1"/>
+
+  <!-- MY READ -->
+  <text x="80" y="1148" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#888" letter-spacing="1.5">// THE PART NOBODY PUT IN THE HEADLINE</text>
+
+  <text x="80" y="1188" font-size="20" font-weight="700" fill="#0A0A0A">doma.xyz is in the first batch.</text>
+  <text x="80" y="1218" font-size="15" fill="#333">they made their primary domain the test subject. an agent that breaks something breaks it on their</text>
+  <text x="80" y="1240" font-size="15" fill="#333">front door before any partner's. press release after the proof, not before. rare ordering for a crypto team.</text>
+
+  <!-- RAILS ACCEPTED -->
+  <text x="80" y="1290" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#888" letter-spacing="1.5">// RAILS THE ENGINE TAKES</text>
+
+  <g transform="translate(80, 1306)">
+    <rect width="170" height="48" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <text x="14" y="22" font-size="14" font-weight="700" fill="#0A0A0A">x402</text>
+    <text x="14" y="40" font-size="11" fill="#666">coinbase + cloudflare</text>
+  </g>
+  <g transform="translate(266, 1306)">
+    <rect width="170" height="48" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <text x="14" y="22" font-size="14" font-weight="700" fill="#0A0A0A">MPP</text>
+    <text x="14" y="40" font-size="11" fill="#666">stripe + tempo</text>
+  </g>
+  <g transform="translate(452, 1306)">
+    <rect width="170" height="48" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <text x="14" y="22" font-size="14" font-weight="700" fill="#0A0A0A">ACP</text>
+    <text x="14" y="40" font-size="11" fill="#666">openai</text>
+  </g>
+  <g transform="translate(638, 1306)">
+    <rect width="170" height="48" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <text x="14" y="22" font-size="14" font-weight="700" fill="#0A0A0A">AP2</text>
+    <text x="14" y="40" font-size="11" fill="#666">google</text>
+  </g>
+
+  <text x="828" y="1326" font-size="13" font-style="italic" fill="#555">doma doesn't pick a winner.</text>
+  <text x="828" y="1344" font-size="13" font-style="italic" fill="#555">it accepts whichever rail</text>
+  <text x="828" y="1362" font-size="13" font-style="italic" fill="#555">the agent shows up on.</text>
+
+  <!-- Footer -->
+  <text x="80" y="1410" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#999" letter-spacing="1">v.1 · annotated · revisable · diagram is the argument, not a summary</text>
+  <text x="1120" y="1410" text-anchor="end" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#999" letter-spacing="1">— end of page —</text>
+</svg>
